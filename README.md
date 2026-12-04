@@ -6,7 +6,7 @@ Light projects built on D1 Mini (ESP8266) boards and a Raspberry Pi, using an 8-
 
 | Folder | What it is |
 | --- | --- |
-| [`motion-light/`](motion-light/) | The main project: a two-board motion-activated light. One D1 Mini watches a PIR sensor, the other drives the LEDs. |
+| [`motion-light/`](motion-light/) | The main project: a two-board motion-activated light. One D1 Mini watches an HC-SR04 ultrasonic sensor, the other drives the LEDs. |
 | [`experiments/arduino/`](experiments/arduino/) | Small D1 Mini test sketches. |
 | [`experiments/pi/`](experiments/pi/) | Python scripts for the Raspberry Pi. |
 
