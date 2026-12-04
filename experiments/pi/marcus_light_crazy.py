@@ -1,3 +1,17 @@
+# MARCUS LIGHT CRAZY (Raspberry Pi)
+# A fast "party mode" light show for an 8-LED NeoPixel strip.
+#
+# What it does:
+#   - Over and over: clears the strip, lights 2 to 5 random LEDs in random
+#     colours, then waits a random 0.03-0.12 seconds. The result is a
+#     fast, flickery disco effect.
+#   - Runs at 40% brightness.
+#   - Press Ctrl+C to stop. It turns all the LEDs off before exiting.
+#
+# Hardware: NeoPixel data wire on GPIO18 (physical pin 12).
+# Needs:    pip install adafruit-circuitpython-neopixel
+# Run with: sudo python3 marcus_light_crazy.py   (NeoPixels need sudo on a Pi)
+
 import time
 import random
 import board

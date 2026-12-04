@@ -1,6 +1,18 @@
 // MOTION SENSOR NODE (D1 Mini #2)
 // Joins the "LightNet" WiFi network created by the light node and tells
 // it to turn on whenever motion is detected. No router involved.
+//
+// What it does:
+//   - Connects to the "LightNet" network, retrying every 5 seconds if it drops.
+//   - Reads the PIR sensor. When motion STARTS (not the whole time it's
+//     detected), it calls http://192.168.4.1/on on the light node.
+//   - If the light node doesn't answer, it keeps retrying every half second
+//     until it gets an "OK" (HTTP 200) back.
+//   - Prints "Motion detected" and the light node's reply to the Serial
+//     Monitor (115200 baud).
+//
+// Hardware: PIR motion sensor (e.g. HC-SR501), output wire on D5 (GPIO14).
+// Note: this board never sends /off, so the light stays on once triggered.
 
 #include <ESP8266WiFi.h>
 #include <ESP8266HTTPClient.h>

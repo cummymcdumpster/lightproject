@@ -1,6 +1,19 @@
 // LIGHT NODE (D1 Mini #1)
 // Creates its own WiFi network (no router needed) and waits for the
 // motion sensor node to tell it to turn the light on.
+//
+// What it does:
+//   - Starts a WiFi access point called "LightNet" at 192.168.4.1.
+//   - Runs a tiny web server with three addresses:
+//       /     -> replies with a help message
+//       /on   -> turns all 8 NeoPixels white
+//       /off  -> turns all the NeoPixels off
+//   - Prints "Light ON" / "Light OFF" to the Serial Monitor (115200 baud).
+//
+// Hardware: 8-LED NeoPixel strip, data wire on D4 (GPIO2).
+// Library:  Adafruit NeoPixel.
+// Tip: you can test it from a phone by joining LightNet and opening
+//      http://192.168.4.1/on in a browser.
 
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
