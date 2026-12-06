@@ -17,7 +17,7 @@
 
 // ---- Settings you can tune ----
 const uint8_t  SENSOR_PIN      = D5;
-const uint16_t TRIGGER_COUNT   = 8;     // flickers per second that count as "too wild". Higher = harder to set off.
+const uint16_t TRIGGER_COUNT   = 2;     // flickers per second that count as "too wild". 2 = very sensitive (crawl only). Higher = harder to set off.
 const uint32_t WINDOW_MS       = 1000;  // how long each counting window is
 const uint32_t COOLDOWN_MS     = 8000;  // after a trigger, wait this long before it can trigger again
 const uint32_t ARMING_DELAY_MS = 5000;  // ignore everything for this long after power-up (time to zip up the bag)
