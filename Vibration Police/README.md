@@ -1,4 +1,4 @@
-# Backpack siren
+# Vibration Police
 
 Two D1 minis. The **sensor node** goes in the kids' backpack with an SW-420 vibration sensor. If they run or jump too hard, it tells the **siren node** to play a police siren on a passive buzzer.
 
